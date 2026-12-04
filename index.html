@@ -53,7 +53,7 @@ function render(){
    "<a class='src' target='_blank' rel='noopener' href='"+esc(c.source)+"'>مصدر الرقم: <span class='en'>"+esc(c.site)+"</span> ("+srclbl(c.src)+")</a>"+
    fbnote(c)+"<details><summary>معاينة الرسالة (بالإنجليزية)</summary><pre>"+esc(m)+"</pre></details></div>";});});
  document.getElementById("list").innerHTML=out||"<p>لا توجد نتائج.</p>";
- document.getElementById("count").textContent=n+" شركة معروضة من "+total+" شركة موثّقة";
+ document.getElementById("count").textContent=n+" شركة معروضة من "+total+" شركة";
  document.getElementById("done").textContent="تم التواصل مع "+dn+" من "+total+" · لم يتم التواصل مع "+(total-dn);
  var f=document.getElementById("flt");f.innerHTML=[["all","الكل"],["yes","تم التواصل"],["no","لم يتم التواصل"]].map(function(x){return "<button type='button' data-f='"+x[0]+"' class='"+(FILTER==x[0]?"on":"")+"'>"+x[1]+"</button>"}).join("");
 }
